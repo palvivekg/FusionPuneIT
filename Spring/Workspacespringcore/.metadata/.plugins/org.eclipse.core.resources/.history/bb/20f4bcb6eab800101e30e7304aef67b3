@@ -1,0 +1,5 @@
+package SpringORM.SpringORM.dao;
+
+public class BookDao {
+
+}

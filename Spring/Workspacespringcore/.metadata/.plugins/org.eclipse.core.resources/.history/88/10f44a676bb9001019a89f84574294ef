@@ -1,0 +1,38 @@
+package SpringORM.SpringORM;
+
+import java.util.List;
+
+import org.springframework.context.ApplicationContext;
+import org.springframework.context.support.ClassPathXmlApplicationContext;
+
+import SpringORM.SpringORM.dao.BookDao;
+import SpringORM.SpringORM.entity.Book;
+
+/**
+ * Hello world!
+ *
+ */
+public class App 
+{
+    public static void main( String[] args )
+    {
+       ApplicationContext apc = new ClassPathXmlApplicationContext("config.xml");
+       BookDao bookDao=(BookDao)apc.getBean("bookDao");
+       
+//       Book book = new Book(102, "Do epic shift", "Ankur");
+//       
+//       bookDao.saveNewBook(book);
+//       System.out.println("data inserted");
+//       
+       
+       //get
+      // Book book = bookDao.getBookDetailsById(101);
+       //System.out.println(book.getBookId()+" "+book.getBookName()+" "+book.getAuther());//get actual value
+       
+       //get all
+       List<Book> listofbook = bookDao.getAllBooks();
+System.out.println(listofbook);       
+       
+       
+    }
+}

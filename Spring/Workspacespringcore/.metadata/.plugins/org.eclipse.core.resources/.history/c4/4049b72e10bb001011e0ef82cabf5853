@@ -1,0 +1,7 @@
+package demo;
+
+public class C {
+    A m1(A a) {
+        return a; // return same A object
+    }
+}

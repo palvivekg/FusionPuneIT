@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+       http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+
+  <!-- Bean declaration -->
+    <bean id="st" class="com.model.Student">
+    <!-- defind list -->
+    <constructor-arg name="marks" >
+    <list><!-- list tag because value is list type list means give multiple value -->
+     <value>80</value> <!-- for multiple value -->
+     <value>90</value>
+      <value>95</value>
+     </list> 
+    </constructor-arg>
+    
+    <!-- defind set -->
+    
+    <constructor-arg name="subject">
+    
+    <set>
+    <value>math</value>
+     <value>Science</value>
+      <value>English</value>
+    </set>
+    </constructor-arg>
+    
+    <!-- map -->
+    <constructor-arg name="department">
+    <map>
+    <entry key="101" value="IT"></entry>
+     <entry key="102" value="Computer"></entry>
+      <entry key="103" value="ComputerScience"></entry>
+    
+    </map>
+    
+    </constructor-arg>
+    
+    
+    </bean>
+    
+</beans>

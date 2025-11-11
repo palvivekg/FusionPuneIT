@@ -1,0 +1,15 @@
+package demo;
+
+public class A {
+    String name = "riya";
+
+    void m1() {
+        B b = new B();
+        b.m1(this); // send A object to B
+    }
+
+    public static void main(String[] args) {
+        A a = new A();
+        a.m1(); // start the chain
+    }
+}

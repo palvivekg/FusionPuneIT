@@ -6,8 +6,8 @@ import java.util.List;
 public class ArrayListDemo {
 public static void main(String[] args) {
 	
-	ArrayList list1 = new ArrayList();
-	list1.add(new Integer(10));
+	ArrayList<Object> list1 = new ArrayList();
+	list1.add(new Integer(10));//Auto-boxing
 	list1.add(20);//Auto-boxing
 	list1.add(new Float(20.5f));
 	list1.add(50.5);//Auto-boxing

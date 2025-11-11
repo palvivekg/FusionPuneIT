@@ -1,0 +1,16 @@
+package demo;
+public class A {
+	
+	
+	
+	String name="riya";
+	 public void m1(){
+		  B b = new B();
+		 String name2= b.m2(name);
+		 System.out.println(name2);
+		 
+	 }
+
+}
+
+

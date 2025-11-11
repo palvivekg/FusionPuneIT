@@ -1,0 +1,24 @@
+package com.orm;
+
+import org.springframework.context.ApplicationContext;
+import org.springframework.context.support.ClassPathXmlApplicationContext;
+
+import com.orm.dao.StudentDao;
+import com.orm.entity.Student;
+
+/**
+ * Hello world!
+ *
+ */
+public class App 
+{
+    public static void main( String[] args )
+    {
+        ApplicationContext apc = new ClassPathXmlApplicationContext("config.xml");
+      StudentDao dao =(StudentDao) apc.getBean("studentDao");
+      //save
+      Student student= new Student(101,"Ram","Pune",56);
+      dao.saveNewStudent(student);
+      
+    }
+}

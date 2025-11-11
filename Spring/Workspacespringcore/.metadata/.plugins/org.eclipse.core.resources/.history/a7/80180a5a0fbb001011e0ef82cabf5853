@@ -1,0 +1,28 @@
+package demo;
+
+public class A {
+	public static void main(String[] args) {
+		
+	
+	
+	String name="riya";
+	 public void m1(){
+		  B b = new B();
+		 String name= b.m2(name);
+		 
+		 System.out.println(name);
+		 
+	 }
+
+}
+}
+
+public class B {
+
+	public String m2(String name){
+		C c = new C(String name);
+		String name=c.m3(name);
+		return name1;
+		
+	}
+}

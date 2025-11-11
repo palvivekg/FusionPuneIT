@@ -1,0 +1,13 @@
+package demo;
+
+public class B {
+
+	public String m2(String a){
+		C c = new C();
+		String a1=c.m3(a);
+		return a1;
+		 
+		
+	}
+	
+}

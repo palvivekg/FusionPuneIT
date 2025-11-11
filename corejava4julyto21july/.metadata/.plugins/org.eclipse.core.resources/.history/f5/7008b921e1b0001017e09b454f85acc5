@@ -1,0 +1,15 @@
+package demo;
+
+import test.AccessDemo;
+
+public class TestAccess extends AccessDemo {
+	public static void main(String[] args) {
+		AccessDemo demo = new TestAccess();//up casting
+		//demo.msg="Hello";
+		((TestAccess)demo).show();
+		
+		TestAccess obj = new TestAccess();
+		obj.show();
+	}
+
+}

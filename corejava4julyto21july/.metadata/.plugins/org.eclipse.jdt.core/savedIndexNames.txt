@@ -1,0 +1,19 @@
+INDEX VERSION 1.130+D:\java training\corejava4julyto21july\.metadata\.plugins\org.eclipse.jdt.core
+4123552870.index
+3993003349.index
+2486946799.index
+3727830301.index
+4020571914.index
+502213910.index
+1139252763.index
+1839781163.index
+1902465893.index
+519895366.index
+1173805569.index
+1754121861.index
+1845232889.index
+3256441711.index
+3200023673.index
+2868695985.index
+3379661715.index
+393109312.index

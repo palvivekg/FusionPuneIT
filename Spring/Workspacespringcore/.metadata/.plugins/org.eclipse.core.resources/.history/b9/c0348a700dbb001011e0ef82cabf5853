@@ -1,0 +1,12 @@
+package demo;
+
+public class A {
+	
+	String name="riya";
+	 public void m1(){
+		  B b = new B();
+		  b.m2(name);
+		 
+	 }
+
+}

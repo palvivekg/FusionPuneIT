@@ -1,0 +1,7 @@
+package test;
+
+public class ObjectClassDemo {
+	Employee emp1 = new Employee(101, "Vivek", 15000);
+    syso
+
+}

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+       http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+
+  <!-- Bean declaration -->
+    <bean id="employee1" class="com.model.Employee" >
+    <constructor-arg name="employeeId"  value="1001"></constructor-arg>
+    <constructor-arg name="employeeName" value="Vivek"></constructor-arg>
+    </bean><!--  this is metadata -->
+    
+     <bean id="employee2" class="com.model.Employee" autowire-candidate="false">
+    <constructor-arg name="employeeId"  value="1002"></constructor-arg>
+    <constructor-arg name="employeeName" value="sanoj"></constructor-arg>
+    </bean><!--  this is metadata -->
+    
+    
+     <bean id="department" class="com.model.Department">
+    <constructor-arg name="deptId"  value="2001"></constructor-arg>
+    <constructor-arg name="deptName" value="IT"></constructor-arg>
+    </bean><!--  this is metadata -->
+    
+    <bean id="company" class="com.model.Company" autowire="constructor">
+    <constructor-arg name="companyId"  value="5001"></constructor-arg>
+    <constructor-arg name="companyName" value="Infoses"></constructor-arg>
+    </bean><!--  this is metadata -->
+    
+    
+</beans>

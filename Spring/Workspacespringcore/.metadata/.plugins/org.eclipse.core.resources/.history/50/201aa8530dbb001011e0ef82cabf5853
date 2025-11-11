@@ -1,0 +1,10 @@
+package demo;
+
+public class C {
+	
+	public string m3(String name){
+		
+		return name;
+	}
+
+}

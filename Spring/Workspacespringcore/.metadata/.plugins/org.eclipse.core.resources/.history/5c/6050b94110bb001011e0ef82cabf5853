@@ -1,0 +1,9 @@
+package demo;
+
+public class B {
+    void m1(A a) {
+        C c = new C();
+        A aReturned = c.m1(a); // send to C and get it back
+        System.out.println(aReturned.name); // print "riya"
+    }
+}
